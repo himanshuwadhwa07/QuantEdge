@@ -1,0 +1,7 @@
+metric,before_cleaning,after_cleaning
+Market records,34920,34920
+Macro records,3898,3898
+Market missing original fields,0,0
+Macro missing original fields,109,109
+Market duplicate keys,0,0
+Macro duplicate keys,0,0

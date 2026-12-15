@@ -1,0 +1,13 @@
+pandas
+numpy
+yfinance
+matplotlib
+seaborn
+scipy
+statsmodels
+requests
+sqlalchemy
+mysql-connector-python
+openpyxl
+jupyter
+python-dotenv

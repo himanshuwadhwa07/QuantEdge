@@ -1,0 +1,13 @@
+Metric,Value
+Market records,34920
+Macro records,3898
+Market assets,20
+Macro indicators,6
+Market missing cells,0
+Macro missing cells,109
+Market duplicate keys,0
+Macro duplicate keys,0
+Invalid price records,0
+Invalid volume records,0
+Invalid OHLC records,0
+Return outliers,519

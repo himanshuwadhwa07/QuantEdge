@@ -1,0 +1,110 @@
+date,series_id,indicator,value,frequency,unit,source,is_missing_original,data_status
+2025-10-01,CPIAUCSL,Consumer Price Index,,Monthly,Index,FRED,True,Missing
+2020-01-20,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2020-02-17,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2020-04-10,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2020-05-25,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2020-07-03,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2020-09-07,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2020-10-12,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2020-11-11,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2020-11-26,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2020-12-25,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2021-01-01,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2021-01-18,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2021-02-15,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2021-05-31,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2021-07-05,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2021-09-06,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2021-10-11,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2021-11-11,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2021-11-25,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2021-12-24,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2022-01-17,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2022-02-21,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2022-04-15,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2022-05-30,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2022-06-20,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2022-07-04,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2022-09-05,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2022-10-10,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2022-11-11,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2022-11-24,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2022-12-26,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2023-01-02,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2023-01-16,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2023-02-20,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2023-05-29,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2023-06-19,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2023-07-04,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2023-09-04,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2023-10-09,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2023-11-23,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2023-12-25,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2024-01-01,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2024-01-15,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2024-02-19,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2024-03-29,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2024-05-27,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2024-06-19,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2024-07-04,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2024-09-02,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2024-10-14,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2024-11-11,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2024-11-28,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2024-12-25,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2025-01-01,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2025-01-20,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2025-02-17,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2025-04-18,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2025-05-26,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2025-06-19,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2025-07-04,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2025-09-01,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2025-10-13,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2025-11-11,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2025-11-27,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2025-12-25,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2026-01-01,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2026-01-19,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2026-02-16,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2026-05-25,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2026-06-19,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2026-07-03,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2026-09-07,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2026-10-12,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2026-11-11,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2026-11-26,DGS10,10-Year Treasury Yield,,Daily,Percent,FRED,True,Missing
+2025-10-01,UNRATE,Unemployment Rate,,Monthly,Percent,FRED,True,Missing
+2020-01-20,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2020-02-17,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2020-04-10,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2020-05-25,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2020-07-03,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2020-09-07,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2020-11-26,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2020-12-25,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2021-01-01,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2021-01-18,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2021-02-15,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2021-04-02,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2021-05-31,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2021-07-05,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2021-09-06,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2021-11-25,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2021-12-24,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2022-01-17,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2022-02-21,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2022-04-15,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2022-12-26,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2023-01-02,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2023-04-07,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2023-12-25,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2024-01-01,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2024-03-29,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2024-12-25,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2025-01-01,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2025-04-18,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2025-12-25,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2026-01-01,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing
+2026-04-03,VIXCLS,Volatility Index,,Daily,Index,FRED,True,Missing

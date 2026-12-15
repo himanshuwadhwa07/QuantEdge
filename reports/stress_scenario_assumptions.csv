@@ -1,0 +1,81 @@
+scenario,ticker,sector,assumed_shock
+Technology Crash,AAPL,Technology,-0.3
+Technology Crash,AIG,Insurance,-0.08
+Technology Crash,ALL,Insurance,-0.08
+Technology Crash,AMZN,Technology,-0.3
+Technology Crash,BAC,Banking,-0.1
+Technology Crash,CVX,Energy,-0.05
+Technology Crash,GLD,ETF,0.05
+Technology Crash,GOOGL,Technology,-0.3
+Technology Crash,GS,Banking,-0.1
+Technology Crash,JNJ,Healthcare,-0.05
+Technology Crash,JPM,Banking,-0.1
+Technology Crash,MSFT,Technology,-0.3
+Technology Crash,NVDA,Technology,-0.3
+Technology Crash,PGR,Insurance,-0.08
+Technology Crash,QQQ,ETF,-0.25
+Technology Crash,SPY,ETF,-0.15
+Technology Crash,TLT,ETF,0.04
+Technology Crash,UNH,Healthcare,-0.05
+Technology Crash,VTI,ETF,-0.15
+Technology Crash,XOM,Energy,-0.05
+Financial Sector Crisis,AAPL,Technology,-0.15
+Financial Sector Crisis,AIG,Insurance,-0.25
+Financial Sector Crisis,ALL,Insurance,-0.25
+Financial Sector Crisis,AMZN,Technology,-0.15
+Financial Sector Crisis,BAC,Banking,-0.35
+Financial Sector Crisis,CVX,Energy,-0.1
+Financial Sector Crisis,GLD,ETF,0.08
+Financial Sector Crisis,GOOGL,Technology,-0.15
+Financial Sector Crisis,GS,Banking,-0.35
+Financial Sector Crisis,JNJ,Healthcare,-0.08
+Financial Sector Crisis,JPM,Banking,-0.35
+Financial Sector Crisis,MSFT,Technology,-0.15
+Financial Sector Crisis,NVDA,Technology,-0.15
+Financial Sector Crisis,PGR,Insurance,-0.25
+Financial Sector Crisis,QQQ,ETF,-0.15
+Financial Sector Crisis,SPY,ETF,-0.2
+Financial Sector Crisis,TLT,ETF,0.06
+Financial Sector Crisis,UNH,Healthcare,-0.08
+Financial Sector Crisis,VTI,ETF,-0.2
+Financial Sector Crisis,XOM,Energy,-0.1
+Broad Market Recession,AAPL,Technology,-0.25
+Broad Market Recession,AIG,Insurance,-0.2
+Broad Market Recession,ALL,Insurance,-0.2
+Broad Market Recession,AMZN,Technology,-0.25
+Broad Market Recession,BAC,Banking,-0.3
+Broad Market Recession,CVX,Energy,-0.25
+Broad Market Recession,GLD,ETF,0.07
+Broad Market Recession,GOOGL,Technology,-0.25
+Broad Market Recession,GS,Banking,-0.3
+Broad Market Recession,JNJ,Healthcare,-0.12
+Broad Market Recession,JPM,Banking,-0.3
+Broad Market Recession,MSFT,Technology,-0.25
+Broad Market Recession,NVDA,Technology,-0.25
+Broad Market Recession,PGR,Insurance,-0.2
+Broad Market Recession,QQQ,ETF,-0.25
+Broad Market Recession,SPY,ETF,-0.22
+Broad Market Recession,TLT,ETF,0.08
+Broad Market Recession,UNH,Healthcare,-0.12
+Broad Market Recession,VTI,ETF,-0.22
+Broad Market Recession,XOM,Energy,-0.25
+Interest Rate Shock,AAPL,Technology,-0.2
+Interest Rate Shock,AIG,Insurance,-0.08
+Interest Rate Shock,ALL,Insurance,-0.08
+Interest Rate Shock,AMZN,Technology,-0.2
+Interest Rate Shock,BAC,Banking,-0.1
+Interest Rate Shock,CVX,Energy,-0.05
+Interest Rate Shock,GLD,ETF,-0.08
+Interest Rate Shock,GOOGL,Technology,-0.2
+Interest Rate Shock,GS,Banking,-0.1
+Interest Rate Shock,JNJ,Healthcare,-0.07
+Interest Rate Shock,JPM,Banking,-0.1
+Interest Rate Shock,MSFT,Technology,-0.2
+Interest Rate Shock,NVDA,Technology,-0.2
+Interest Rate Shock,PGR,Insurance,-0.08
+Interest Rate Shock,QQQ,ETF,-0.2
+Interest Rate Shock,SPY,ETF,-0.12
+Interest Rate Shock,TLT,ETF,-0.18
+Interest Rate Shock,UNH,Healthcare,-0.07
+Interest Rate Shock,VTI,ETF,-0.12
+Interest Rate Shock,XOM,Energy,-0.05

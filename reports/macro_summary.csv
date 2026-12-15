@@ -1,0 +1,7 @@
+Series_ID,Indicator,Frequency,Records,Valid_Values,Start_Date,End_Date,Missing_Values
+CPIAUCSL,Consumer Price Index,Monthly,83,82,2020-01-01,2026-11-01,1
+DGS10,10-Year Treasury Yield,Daily,1811,1736,2020-01-02,2026-12-10,75
+FEDFUNDS,Federal Funds Rate,Monthly,83,83,2020-01-01,2026-11-01,0
+GDP,Gross Domestic Product,Quarterly,27,27,2020-01-01,2026-07-01,0
+UNRATE,Unemployment Rate,Monthly,83,82,2020-01-01,2026-11-01,1
+VIXCLS,Volatility Index,Daily,1811,1779,2020-01-02,2026-12-10,32
